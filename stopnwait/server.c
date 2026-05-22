@@ -29,7 +29,7 @@ int main() {
         n = recv(client_sock, client_msg, 
                  sizeof(client_msg), 0);
                  
-        if(n <= 0) break;
+        if(n <= 0) break;//i.e if exited or if error
         
         printf("\nReceived Frame: %s\n", client_msg);
         
